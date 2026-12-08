@@ -1,0 +1,1311 @@
+{
+  "Fashion": {
+    "fonts": {
+      "heading": "font-['Playfair_Display',serif]",
+      "body": "font-['Poppins',sans-serif]",
+      "mono": "font-mono",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap"
+    },
+    "templateComponents": {
+      "template-1": {
+        "fonts": {
+          "heading": "font-['Playfair_Display',serif]",
+          "body": "font-['Poppins',sans-serif]",
+          "mono": "font-mono",
+          "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap"
+        },
+        "shared": {
+          "Header": "FashionHeader1",
+          "Footer": "FashionFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "FashionHomeHero1"
+              },
+              {
+                "key": "About",
+                "component": "FashionAbout1"
+              },
+              {
+                "key": "Gallery",
+                "component": "FashionGallery1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "FashionTestimonials1"
+              }
+            ]
+          },
+          "about": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "FashionAboutHero1"
+              },
+              {
+                "key": "AboutPage",
+                "component": "FashionAboutPage1"
+              }
+            ]
+          },
+          "portfolio": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "FashionPortfolioHero1"
+              },
+              {
+                "key": "Gallery",
+                "component": "FashionGalleryPage1"
+              }
+            ]
+          },
+          "services": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "FashionServicesHero1"
+              },
+              {
+                "key": "Services",
+                "component": "FashionServicesPage1"
+              }
+            ]
+          },
+          "serviceDetail": {
+            "components": [
+              {
+                "key": "Services",
+                "component": "FashionServiceDetail1"
+              }
+            ]
+          },
+          "blogs": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "FashionBlogHero1"
+              },
+              {
+                "key": "Blog",
+                "component": "FashionBlogPage1"
+              }
+            ]
+          },
+          "blogDetail": {
+            "components": [
+              {
+                "key": "Blog",
+                "component": "FashionBlogDetail1"
+              }
+            ]
+          },
+          "contact": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "FashionContactHero1"
+              },
+              {
+                "key": "Contact",
+                "component": "FashionContactForm1"
+              }
+            ]
+          },
+          "thankYou": {
+            "components": [
+              {
+                "key": "ThankYou",
+                "component": "FashionThankYou1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Hero": {
+        "variants": {
+          "FashionHomeHero1": {
+            "slides": [
+              {
+                "image": "/images/hero-slide-new-1.jpg",
+                "alt": "Tara Verma — Parisian Beret & Riviera Blue Silhouette",
+                "line1": "Hi,",
+                "line2": "I'm Tara Verma",
+                "objectPosition": "50% 15%"
+              },
+              {
+                "image": "/images/hero-slide-new-2.jpg",
+                "alt": "Tara Verma — Haute Couture Noir & Chromatics",
+                "line1": "Haute",
+                "line2": "Couture",
+                "objectPosition": "50% 50%"
+              },
+              {
+                "image": "/images/hero-slide-new-3.jpg",
+                "alt": "Tara Verma — Metropolitan Night Glow & Cashmere",
+                "line1": "Gala",
+                "line2": "Opulence",
+                "objectPosition": "65% 30%"
+              }
+            ]
+          },
+          "FashionAboutHero1": {
+            "title": "About Me",
+            "subtitle": "Editorial Stylist & Creative Director",
+            "image": "/images/model-hero.webp",
+            "homeText": "Home",
+            "breadcrumb": "About Me",
+            "titleStart": "About",
+            "titleHighlight": "Me",
+            "objectPosition": "50% 20%"
+          },
+          "FashionPortfolioHero1": {
+            "image": "/images/tara-pillar-global.webp",
+            "objectPosition": "50% 32%",
+            "homeText": "Home",
+            "breadcrumb": "Portfolio",
+            "titleStart": "Portfolio",
+            "titleHighlight": ""
+          },
+          "FashionServicesHero1": {
+            "title": "Services",
+            "subtitle": "High-Fashion Styling & Brand Direction",
+            "image": "/images/model-suit.webp",
+            "objectPosition": "50% 8%",
+            "homeText": "Home",
+            "breadcrumb": "Services",
+            "titleStart": "Services",
+            "titleHighlight": ""
+          },
+          "FashionBlogHero1": {
+            "image": "/images/model-roses.webp",
+            "homeText": "Home",
+            "breadcrumb": "Blog",
+            "titleStart": "Blog",
+            "titleHighlight": ""
+          },
+          "FashionContactHero1": {
+            "title": "Contact Us",
+            "image": "/images/model-blazer.webp",
+            "homeText": "Home",
+            "breadcrumb": "Contact Us",
+            "titleStart": "Contact",
+            "titleHighlight": "Us"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "FashionAbout1": {
+            "name": "TARA VERMA",
+            "heroImage": "/images/model-hero.webp",
+            "objectPosition": "50% 28%",
+            "badge": "",
+            "spotlightTitleStart": "The Journey of ",
+            "spotlightTitleHighlight": "Sartorial Storytelling",
+            "spotlightQuote": "Fashion styling is the deliberate art of visual storytelling through cut, drape, and structural harmony.",
+            "spotlightParagraphs": [
+              "Over seven years of creative direction across Paris, Milan, and New Delhi, Tara Verma curates bespoke capsule wardrobes, red carpet appearances, and high-impact editorials defined by razor-sharp tailoring and timeless elegance.",
+              "Every bespoke engagement harmonizes sculptural couture silhouettes with tactile artisanal fabrics, creating an enduring aesthetic narrative of poise, intention, and quiet luxury."
+            ],
+            "primaryButtonText": "Book Consultation",
+            "primaryButtonLink": "#contact",
+            "secondaryButtonText": "View Portfolio",
+            "secondaryButtonLink": "#portfolio",
+            "spotlightStats": [
+              {
+                "label": "Years Styling",
+                "value": "7+"
+              },
+              {
+                "label": "Outfits Curated",
+                "value": "200+"
+              },
+              {
+                "label": "Brand Campaigns",
+                "value": "50+"
+              },
+              {
+                "label": "Bespoke Curation",
+                "value": "100%"
+              }
+            ]
+          }
+        }
+      },
+      "AboutPage": {
+        "variants": {
+          "FashionAboutPage1": {
+            "sectionBadge": "",
+            "sectionTitle": "About Tara Verma",
+            "image": "/images/model-blazer.webp",
+            "imageAlt": "Tara Verma — Fashion Stylist & Atelier Creative Director",
+            "missionTitle": "My Mission",
+            "paragraphs": [
+              "Personal style is an architectural language — an intentional harmony of structural cut, draped silk, and proportion that commands presence without uttering a word. Guided by quiet luxury and restraint, each curation cuts through ephemeral micro-trends to cultivate an enduring sartorial identity.",
+              "Bridging European haute couture ateliers with handcrafted artisanal textiles, I curate bespoke capsule wardrobes and red-carpet appearances for discerning clientele worldwide, elevating everyday presence into an effortless work of art.",
+              "Every collaboration is underpinned by bespoke fabric sourcing, precise silhouette architecture, and a commitment to timeless elegance that transcends fleeting seasonal fads."
+            ],
+            "primaryButtonText": "Book Consultation",
+            "primaryButtonLink": "#contact",
+            "secondaryButtonText": "Explore Services",
+            "secondaryButtonLink": "#services",
+            "spheresSection": {
+              "badge": "",
+              "title": "The Tara Verma Atelier",
+              "items": [
+                {
+                  "title": "Bespoke Capsule Architecture",
+                  "tagline": "PERSONAL WARDROBE CURATION",
+                  "image": "/images/model-roses.webp",
+                  "desc": "Deconstructing seasonal clutter to engineer 15-piece signature capsule wardrobes defined by razor-sharp tailoring, fluid silks, and effortless metropolitan ease."
+                },
+                {
+                  "title": "Red Carpet & Gala Styling",
+                  "tagline": "HAUTE COUTURE DIRECTION",
+                  "image": "/images/model-red-gown-clean.webp",
+                  "desc": "Directing high-visibility red carpet appearances and gala silhouettes with commanding posture, architectural train pacing, and dramatic jewel-toned luxury."
+                },
+                {
+                  "title": "Editorial Creative Direction",
+                  "tagline": "CAMPAIGN & LOOKBOOK CONCEPTS",
+                  "image": "/images/model-suit.webp",
+                  "desc": "Bridging storied European fashion houses with contemporary visual storytelling, sculpting on-set garment tension and cinematic lighting for major lookbooks."
+                }
+              ]
+            },
+            "pillarsSection": {
+              "badge": "",
+              "titleStart": "The Four Style ",
+              "titleHighlight": "Pillars",
+              "subtitle": "Every outfit, wardrobe curation, and creative direction is anchored in four foundational design codes.",
+              "codePrefix": "CODE",
+              "pillarPrefix": "Pillar",
+              "pillarSuffix": "Architecture",
+              "items": [
+                {
+                  "id": "minimalist",
+                  "number": "01",
+                  "roman": "I",
+                  "title": "Minimalist Elegance",
+                  "tagline": "Quiet Luxury & Clean Lines",
+                  "description": "True sophistication lies in restraint. We strip away decorative excess to celebrate the pure architecture of garments, impeccable tailoring, and the unforced confidence of the woman wearing them.",
+                  "quote": "Simplicity is not the lack of clutter; it is the presence of absolute intention.",
+                  "image": "/images/model-studio.webp"
+                },
+                {
+                  "id": "tailoring",
+                  "number": "02",
+                  "roman": "II",
+                  "title": "Tailoring & Draped Silk",
+                  "tagline": "Fluid Feminine Movement",
+                  "description": "A deliberate dialogue between masculine sharpness and feminine fluidity. Pairing razor-sharp double-breasted blazers with liquid silk slip drapes creates an unforgettable sartorial tension.",
+                  "quote": "Contrast creates character: structured strength softened by fluid grace.",
+                  "image": "/images/model-suit.webp",
+                  "objectPosition": "50% 8%"
+                },
+                {
+                  "id": "chromatics",
+                  "number": "03",
+                  "roman": "III",
+                  "title": "Gold & Noir Chromatics",
+                  "tagline": "Timeless Chromatic Dialogue",
+                  "description": "Obsidian noir forms the timeless canvas, brought to life through luminous champagne golds, warm ivory, and rich desert neutrals that flatter every skin tone in any lighting.",
+                  "quote": "Color is psychological; the right tonal harmony gives commanding presence.",
+                  "image": "/images/tara-pillar-chromatics.webp",
+                  "objectPosition": "50% 10%"
+                },
+                {
+                  "id": "global",
+                  "number": "04",
+                  "roman": "IV",
+                  "title": "Global Fashion Bases",
+                  "tagline": "Paris · Milan · New Delhi",
+                  "description": "Bridging the storied haute couture ateliers of Europe with India's rich artisanal heritage. Bringing international front-row perspectives to everyday wardrobe curation.",
+                  "quote": "Global aesthetic awareness translates runways into wearable personal style.",
+                  "image": "/images/tara-pillar-global.webp"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "FashionGallery1": {
+            "badge": "",
+            "titleStart": "Curated Style ",
+            "titleHighlight": "Gallery",
+            "buttonText": "View All Archives",
+            "buttonLink": "#portfolio",
+            "footerLeftText": "SARTORIAL ARCHIVE",
+            "footerRightText": "2026 EDITION",
+            "lightboxNavigateHint": "Use ← / → keys to navigate",
+            "lightboxPaletteLabel": "Palette:",
+            "lightboxCloseHint": "ESC to close"
+          },
+          "FashionGalleryPage1": {
+            "archiveTapeLeft": "TARA VERMA SARTORIAL ARCHIVE",
+            "archiveTapeCenter": "CURATED PORTFOLIO · 2026",
+            "archiveTapeRight": "CLICK ANY FRAME TO EXPAND",
+            "lightboxNavigateHint": "Use ← / → keys to navigate",
+            "lightboxPaletteLabel": "Palette:",
+            "lightboxCloseHint": "ESC to close",
+            "loadingText": "Loading Portfolio Gallery...",
+            "items": [
+              {
+                "id": "port-1",
+                "title": "Palace Balcony Sunset Edit",
+                "image": "/images/model-hero.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Golden Amber",
+                    "color": "#C9A96E"
+                  },
+                  {
+                    "name": "Midnight Noir",
+                    "color": "#0A0A0A"
+                  }
+                ]
+              },
+              {
+                "id": "port-2",
+                "title": "Summer Riviera Linen Aesthetic",
+                "image": "/images/tara-pillar-global.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Emerald Glaze",
+                    "color": "#0F382A"
+                  },
+                  {
+                    "name": "Opal White",
+                    "color": "#F0EBE1"
+                  }
+                ]
+              },
+              {
+                "id": "port-3",
+                "title": "Emerald Silk Parisian Runway",
+                "image": "/hero-slide-1.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Crimson Silk",
+                    "color": "#8B1E2E"
+                  },
+                  {
+                    "name": "Champagne Gold",
+                    "color": "#DFC18A"
+                  }
+                ]
+              },
+              {
+                "id": "port-4",
+                "title": "Milanese Tailored Silk Suiting",
+                "image": "/images/model-suit.webp",
+                "objectPosition": "50% 8%",
+                "variants": [
+                  {
+                    "name": "Haute Sapphire",
+                    "color": "#162846"
+                  },
+                  {
+                    "name": "Obsidian",
+                    "color": "#141414"
+                  }
+                ]
+              },
+              {
+                "id": "port-5",
+                "title": "Architectural Houndstooth Power Blazer",
+                "image": "/images/model-blazer.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Rose Petal",
+                    "color": "#B85D6C"
+                  },
+                  {
+                    "name": "Pearl Cream",
+                    "color": "#EDE6D6"
+                  }
+                ]
+              },
+              {
+                "id": "port-6",
+                "title": "Scarlet & Gold Gala Balcony Gown",
+                "image": "/hero-slide-3.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Tuxedo Black",
+                    "color": "#0F0F0F"
+                  },
+                  {
+                    "name": "Chalk Pinstripe",
+                    "color": "#E0DED9"
+                  }
+                ]
+              },
+              {
+                "id": "port-7",
+                "title": "Atelier Cashmere Knitwear & Silk",
+                "image": "/images/model-studio.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Monochrome Silver",
+                    "color": "#9E9E9E"
+                  },
+                  {
+                    "name": "Charcoal Velvet",
+                    "color": "#242526"
+                  }
+                ]
+              },
+              {
+                "id": "port-8",
+                "title": "Contemporary Metropolitan Power Tailoring",
+                "image": "/images/model-contact.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Bespoke Bronze",
+                    "color": "#9E6D38"
+                  },
+                  {
+                    "name": "Raw Linen",
+                    "color": "#D9C9B4"
+                  }
+                ]
+              },
+              {
+                "id": "port-9",
+                "title": "Venice Red Carpet Reception Gown",
+                "image": "/images/model-red-gown-clean.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Desert Sand",
+                    "color": "#C4A482"
+                  },
+                  {
+                    "name": "Sunset Ochre",
+                    "color": "#BF5700"
+                  }
+                ]
+              },
+              {
+                "id": "port-10",
+                "title": "Structured Obsidian Tuxedo Ensemble",
+                "image": "/images/model-suit.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Royal Zari Gold",
+                    "color": "#D4AF37"
+                  },
+                  {
+                    "name": "Ruby Weave",
+                    "color": "#7A1C24"
+                  }
+                ]
+              },
+              {
+                "id": "port-11",
+                "title": "Romantic Organza & Roses Haute Couture",
+                "image": "/images/model-roses.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Studio White",
+                    "color": "#F7F5F0"
+                  },
+                  {
+                    "name": "Pitch Jet",
+                    "color": "#111111"
+                  }
+                ]
+              },
+              {
+                "id": "port-12",
+                "title": "Champagne Gold Draped Evening Silhouette",
+                "image": "/images/tara-pillar-chromatics.webp",
+                "objectPosition": "50% 20%",
+                "variants": [
+                  {
+                    "name": "Gala Midnight",
+                    "color": "#0D1B2A"
+                  },
+                  {
+                    "name": "Starlight Gold",
+                    "color": "#E5C583"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "FashionServicesPage1": {
+            "intro": {
+              "badge": "",
+              "titleStart": "Bespoke Sartorial ",
+              "titleHighlight": "Offerings",
+              "description": "Four tailored creative engagements sculpted to elevate personal presence, brand visibility, and visual storytelling."
+            },
+            "suitePrefix": "SUITE 0",
+            "exploreSuitePrefix": "Explore Suite 0",
+            "directInquiryText": "Direct Inquiry →",
+            "bottomCtaText": "Book Appointment",
+            "bottomCtaLink": "#contact",
+            "advantage": {
+              "image": "/images/model-contact.webp",
+              "philosophyLabel": "Tara Verma Philosophy",
+              "philosophyQuote": "True fashion is the harmony of silhouette, confidence, and soulful living.",
+              "badge": "",
+              "titleStart": "Authentic High-Fashion & ",
+              "titleHighlight": "Lifestyle Direction",
+              "quote": "With commanding aesthetic presence, international front-row exposure, and intuitive mastery of silhouettes, Tara transforms every collaboration into a timeless work of art.",
+              "description": "Whether styling high-profile appearances, creating seasonal lookbooks for global luxury fashion houses, or directing editorial campaigns across Paris, Milan, and New Delhi, Tara delivers an uncompromising standard of sartorial excellence.",
+              "stats": [
+                {
+                  "label": "Community",
+                  "value": "250K+"
+                },
+                {
+                  "label": "Luxury Brands",
+                  "value": "50+"
+                },
+                {
+                  "label": "Lookbooks",
+                  "value": "120+"
+                },
+                {
+                  "label": "Fashion Weeks",
+                  "value": "14+"
+                }
+              ],
+              "buttonText": "Inquire Collaboration",
+              "buttonLink": "#contact"
+            },
+            "portraitArchives": {
+              "badge": "",
+              "titleStart": "Personal Portrait ",
+              "titleHighlight": "Archives",
+              "description": "Continuous 35mm archival loop. Hover to pause the reel, click any plate to open full-screen viewer.",
+              "headerTapeLeft": "KODAK TRI-X 400 · CONTINUOUS EXHIBITION REEL",
+              "headerTapeCenterSuffix": "ARCHIVAL PORTRAIT PLATES",
+              "headerTapeRight": "PARIS · MILAN · LONDON · NEW DELHI",
+              "footerTapeLeft": "SAFETY FILM ◆ NO. 4022",
+              "footerTapeCenter": "HOVER TO PAUSE LOOP · CLICK TO EXPAND",
+              "footerTapeRight": "EXHIBITION ARCHIVES 2026",
+              "lightboxNavigateHint": "Use ← / → keys to navigate",
+              "lightboxCloseHint": "ESC to close",
+              "items": [
+                {
+                  "id": "p1",
+                  "plateNumber": "PLATE 01",
+                  "title": "The Noir Tuxedo Edit",
+                  "location": "Paris Atelier",
+                  "year": "2026",
+                  "image": "/images/model-suit.webp"
+                },
+                {
+                  "id": "p2",
+                  "plateNumber": "PLATE 02",
+                  "title": "Crimson Velvet Drama",
+                  "location": "Milan Runway",
+                  "year": "2026",
+                  "image": "/images/tara-pillar-chromatics.webp"
+                },
+                {
+                  "id": "p3",
+                  "plateNumber": "PLATE 03",
+                  "title": "Damask Rose & Velvet",
+                  "location": "London Editorial",
+                  "year": "2025",
+                  "image": "/images/model-roses.webp"
+                },
+                {
+                  "id": "p4",
+                  "plateNumber": "PLATE 04",
+                  "title": "Classic Monochrome",
+                  "location": "Rome Studio",
+                  "year": "2025",
+                  "image": "/images/model-blazer.webp"
+                },
+                {
+                  "id": "p5",
+                  "plateNumber": "PLATE 05",
+                  "title": "Golden Hour Lifestyle Muse",
+                  "location": "Amalfi Coast",
+                  "year": "2026",
+                  "image": "/images/model-contact.webp"
+                },
+                {
+                  "id": "p6",
+                  "plateNumber": "PLATE 06",
+                  "title": "Studio Fine Portraiture",
+                  "location": "New Delhi Atelier",
+                  "year": "2025",
+                  "image": "/hero-slide-1.webp"
+                },
+                {
+                  "id": "p7",
+                  "plateNumber": "PLATE 07",
+                  "title": "The Signature Muse Portrait",
+                  "location": "Paris Fashion Week",
+                  "year": "2026",
+                  "image": "/hero-slide-3.webp"
+                },
+                {
+                  "id": "p8",
+                  "plateNumber": "PLATE 08",
+                  "title": "Couture Velvet Evening Poise",
+                  "location": "Milan Fashion Archive",
+                  "year": "2026",
+                  "image": "/images/model-roses.webp"
+                }
+              ]
+            },
+            "items": [
+              {
+                "id": "bespoke-styling",
+                "title": "Bespoke Wardrobe Styling",
+                "subtitle": "CAPSULE & PERSONAL STYLING",
+                "desc": "Personalized wardrobe curation, seasonal lookbooks, silhouette coordination, and bespoke occasion wear styling tailored to your distinct lifestyle.",
+                "image": "/images/model-hero.webp"
+              },
+              {
+                "id": "brand-campaigns",
+                "title": "Luxury Brand Partnerships",
+                "subtitle": "CREATIVE AMBASSADORSHIP",
+                "desc": "High-impact creative collaborations, digital lookbooks, and luxury brand ambassadorship for world-renowned fashion, beauty, and lifestyle houses.",
+                "image": "/images/model-hero.webp"
+              },
+              {
+                "id": "editorial-direction",
+                "title": "Editorial Creative Direction",
+                "subtitle": "VISUAL DIRECTION",
+                "desc": "Full-spectrum creative direction for publications, lookbooks, and fashion labels. From moodboard ideation to on-set visual aesthetics.",
+                "image": "/images/model-suit.webp"
+              },
+              {
+                "id": "lifestyle-travel",
+                "title": "Lifestyle & Travel Aesthetics",
+                "subtitle": "RESORT & DESTINATION",
+                "desc": "Curated travel chronicles, luxury hospitality partnerships, and resort-wear visual stories that capture the essence of effortless global living.",
+                "image": "/hero-slide-1.webp"
+              }
+            ]
+          },
+          "FashionServiceDetail1": {
+            "homeText": "Home",
+            "servicesBreadcrumb": "Services",
+            "floatingBadge": "BESPOKE DIRECTION",
+            "preludeBadge": "CURATORIAL PRELUDE",
+            "quoteCredit": "— Tara Verma · Fashion Stylist",
+            "authorName": "By Tara Verma",
+            "authorRole": "Fashion Stylist & Atelier Creative Director",
+            "authorAvatar": "/images/tara-contact-hero.webp",
+            "ctaButtonText": "Curate Look with Stylist",
+            "plateCaption": "Editorial Plate · Styled by Tara Verma",
+            "principlesSection": {
+              "badgeLeft": "Tara Verma Editorial Notes",
+              "badgeRight": "CURATORIAL CHECKLIST",
+              "title": "Core Sartorial Principles",
+              "subtitle": "Key architectural rules distilled from this styling study:",
+              "items": [
+                {
+                  "rule": "Rule 01 · Proportions",
+                  "title": "Architectural Silhouette",
+                  "description": "Anchor every outfit with one strong structured piece to maintain intentional balance and visual line."
+                },
+                {
+                  "rule": "Rule 02 · Tactility",
+                  "title": "Intentional Texture Clash",
+                  "description": "Juxtapose matte surfaces like boiled wool and denim with liquid satins and raw mulberries."
+                },
+                {
+                  "rule": "Rule 03 · Discipline",
+                  "title": "Tonal Restraint",
+                  "description": "Restrict each look to two complementary tones to achieve effortless, timeless quiet luxury."
+                }
+              ]
+            },
+            "moreHeading": "More Curations from the Atelier",
+            "services": [
+              {
+                "id": "bespoke-styling",
+                "suiteNumber": "SUITE 01",
+                "title": "Bespoke Wardrobe Styling",
+                "subtitle": "Capsule Curation & Silhouette Architecture",
+                "heroImage": "/images/model-suit.webp",
+                "leadDescription": "An intimate creative engagement engineered to define your signature sartorial language. We audit your wardrobe, eliminate noise, and curate a high-impact capsule tailored to your lifestyle and public appearances.",
+                "taraQuote": "True personal style is the deliberate discipline of knowing what silhouettes, fabrics, and proportions command your presence.",
+                "sections": [
+                  {
+                    "heading": "01. Wardrobe Architecture & High-Impact Editing",
+                    "text": "Every bespoke engagement begins with a ruthless deconstruction of your existing wardrobe rotation. We isolate core investment pieces, eliminate stylistic noise, and identify structural silhouette gaps. The result is a refined foundation where every garment serves an intentional purpose in commanding presence.",
+                    "wideImage": "/images/model-red-gown-clean.webp"
+                  },
+                  {
+                    "heading": "02. The Modular Capsule Matrix & Atelier Sourcing",
+                    "text": "We engineer a cohesive 10 to 15 piece modular wardrobe where every garment harmonizes across texture, cut, and chromatic depth. With private direct access to premier European ateliers in Paris and Milan, rare virgin wools and liquid silks are tailored to your precise measurements.",
+                    "images": [
+                      "/images/model-blazer.webp",
+                      "/images/model-contact.webp"
+                    ]
+                  },
+                  {
+                    "heading": "03. Precision Master Fitting & Digital Lookbook",
+                    "text": "Private fitting sessions ensure every lapel break, hemline, and drape conforms flawlessly to your posture. We deliver a custom high-definition digital lookbook featuring over 40 distinct styling combinations ready for immediate deployment across business, galas, and travel.",
+                    "wideImage": "/images/model-studio.webp"
+                  }
+                ]
+              },
+              {
+                "id": "brand-campaigns",
+                "suiteNumber": "SUITE 02",
+                "title": "Luxury Brand Partnerships",
+                "subtitle": "Creative Ambassadorship & High-Fashion Alignment",
+                "heroImage": "/images/model-hero.webp",
+                "leadDescription": "Elevating luxury houses through high-impact visual storytelling, runway front-row ambassadorship, and refined digital lookbooks that engage discerning international clientele.",
+                "taraQuote": "A luxury collaboration must embody the genuine romance of craftsmanship, silhouette harmony, and cultural heritage.",
+                "sections": [
+                  {
+                    "heading": "01. International Fashion Week Ambassadorship",
+                    "text": "Front-row appearances, live runway diaries, and bespoke street-style moments across Paris, Milan, and New York Fashion Weeks. Tara delivers sophisticated cultural alignment and authentic brand visibility among global fashion tastemakers and discerning clientele.",
+                    "wideImage": "/images/tara-pillar-global.webp"
+                  },
+                  {
+                    "heading": "02. Cinematic Lookbook & Garment Direction",
+                    "text": "Directing exclusive co-branded seasonal lookbooks that frame signature couture garments with sculptural poise, elevated lighting, and narrative depth. We produce compelling editorial imagery designed to captivate high-net-worth audiences.",
+                    "images": [
+                      "/images/model-roses.webp",
+                      "/images/model-suit.webp"
+                    ]
+                  },
+                  {
+                    "heading": "03. High-Conversion Commercial Endorsements",
+                    "text": "Authentic multi-platform creative collaborations connecting fine jewelry, luxury accessories, and haute couture to an engaged community of over 250K fashion aficionados with verifiable commercial impact.",
+                    "wideImage": "/images/model-hero.webp"
+                  }
+                ]
+              },
+              {
+                "id": "editorial-direction",
+                "suiteNumber": "SUITE 03",
+                "title": "Editorial Creative Direction",
+                "subtitle": "Concept, Styling & Master Visual Storytelling",
+                "heroImage": "/images/model-suit.webp",
+                "leadDescription": "Full-spectrum creative direction for publications, lookbooks, and high-fashion ateliers. From concept moodboards to on-set garment pacing and final spread sequencing.",
+                "taraQuote": "Creative direction is the choreography of beauty — aligning posture, garment tension, and shadow to stop the world.",
+                "sections": [
+                  {
+                    "heading": "01. Publication Covers & Master Spreads",
+                    "text": "Conceptualizing and directing print and digital magazine cover stories defined by evocative narrative tension, avant-garde tailoring, and storytelling depth. From visual treatment decks to final spread layouts, every frame is crafted to leave an indelible impression.",
+                    "wideImage": "/images/tara-pillar-chromatics.webp"
+                  },
+                  {
+                    "heading": "02. On-Set Garment Pacing & Drapery Sculpting",
+                    "text": "Orchestrating live movement, architectural drape pinning, and silhouette tension during fast-paced studio and location shoots with top international fashion photographers and crews.",
+                    "images": [
+                      "/images/model-blazer.webp",
+                      "/images/model-red-gown-clean.webp"
+                    ]
+                  },
+                  {
+                    "heading": "03. Chromatic Synchronization & Spread Sequencing",
+                    "text": "Aligning fabric sheen, spatial architecture, and natural lighting to achieve chromatic harmony across every spread. We sequence the final narrative with typography hierarchy that commands global editorial respect.",
+                    "wideImage": "/images/model-studio.webp"
+                  }
+                ]
+              },
+              {
+                "id": "lifestyle-travel",
+                "suiteNumber": "SUITE 04",
+                "title": "Lifestyle & Travel Aesthetics",
+                "subtitle": "Destination & Resort Wardrobe Curation",
+                "heroImage": "/hero-slide-1.webp",
+                "leadDescription": "Curating destination wardrobes, luxury hospitality partnerships, and jet-set visual stories that capture effortless global living from Amalfi to Paris.",
+                "taraQuote": "Travel styling is harmonizing your silhouette with sea breezes, stone terraces, and golden sunset light.",
+                "sections": [
+                  {
+                    "heading": "01. Destination Wardrobe Architecture",
+                    "text": "Selecting sun-washed lightweight linens, fluid silk slips, and effortless evening resortwear engineered for Mediterranean itineraries and coastal living. We harmonize your silhouette with maritime breezes, stone terraces, and golden sunset light.",
+                    "wideImage": "/hero-slide-3.webp"
+                  },
+                  {
+                    "heading": "02. Luxury Hospitality & Coastal Diaries",
+                    "text": "Crafting atmospheric visual chronicles celebrating boutique villas, private yachts, and heritage hospitality properties through sophisticated style narratives that embody the romance of effortless global living.",
+                    "images": [
+                      "/images/model-roses.webp",
+                      "/images/model-contact.webp"
+                    ]
+                  },
+                  {
+                    "heading": "03. Artisanal Textile Expeditions",
+                    "text": "Documenting regional master weavers, hand-dyed silks, and ancestral crafts from Amalfi to New Delhi—integrating genuine artisanal soul and cultural depth into contemporary resort fashion collections.",
+                    "wideImage": "/hero-slide-1.webp"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "FashionTestimonials1": {
+            "badge": "",
+            "titleStart": "What Visionary ",
+            "titleHighlight": "Houses Say",
+            "description": "Voices from visionary fashion houses and creative directors worldwide.",
+            "headerTapeLeft": "PREMIER FASHION HOUSES",
+            "headerTapeCenter": "PARIS · MILAN · LONDON · NEW DELHI",
+            "headerTapeRight": "VERIFIED ENDORSEMENTS",
+            "footerTapeLeft": "SAFETY ARCHIVE ◆ NO. 8840",
+            "footerTapeCenter": "HOVER TO PAUSE REEL",
+            "footerTapeRight": "2026 EDITIONS",
+            "items": [
+              {
+                "id": "test-1",
+                "quote": "Tara's poise and elegance make her a true dream to direct on the runway.",
+                "author": "Henri Moreau",
+                "role": "Haute Couture Director",
+                "avatar": "/images/model-suit.webp",
+                "city": "Paris, France"
+              },
+              {
+                "id": "test-2",
+                "quote": "She brought our entire editorial campaign to life with stunning artistic depth.",
+                "author": "Marco Bellini",
+                "role": "Fashion Photographer",
+                "avatar": "/images/model-contact.webp",
+                "city": "Milan, Italy"
+              },
+              {
+                "id": "test-3",
+                "quote": "Her styling redefined what contemporary quiet luxury means on the runway.",
+                "author": "Sophie Laurent",
+                "role": "Senior Fashion Editor",
+                "avatar": "/images/model-hero.webp",
+                "city": "Milan, Italy"
+              },
+              {
+                "id": "test-4",
+                "quote": "Every silhouette and tonal palette she curates feels effortless and timeless.",
+                "author": "Alexander Ward",
+                "role": "Luxury Brand Director",
+                "avatar": "/images/model-blazer.webp",
+                "city": "London, UK"
+              },
+              {
+                "id": "test-5",
+                "quote": "Tara bridges haute couture with artisanal craft with unmatched glamour.",
+                "author": "Vikramaditya Seth",
+                "role": "Editorial Director",
+                "avatar": "/images/model-hero.webp",
+                "city": "New Delhi, India"
+              }
+            ]
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "FashionBlogPage1": {
+            "readMoreText": "Read Chronicle",
+            "byPrefix": "By",
+            "consultationBanner": {
+              "badge": "",
+              "titleStart": "Curate Your Signature ",
+              "titleHighlight": "Sartorial Identity",
+              "description": "Collaborate directly with Tara Verma on personal wardrobe capsules, red-carpet appearances, or brand creative direction.",
+              "buttonText": "Connect with Stylist",
+              "buttonLink": "#contact"
+            },
+            "items": [
+              {
+                "id": "the-2026-capsule-wardrobe-essential-pieces",
+                "title": "The 2026 Capsule Wardrobe",
+                "excerpt": "How to build a versatile, timeless wardrobe with ten core investment pieces that transition seamlessly from day to night across all seasons.",
+                "category": "STYLE CURATION",
+                "date": "February 2026",
+                "author": "Tara Verma",
+                "image": "/images/tara-pillar-chromatics.webp",
+                "intro": "A thoughtful capsule wardrobe is not about limitation — it is the ultimate expression of personal liberation. By investing in ten meticulously tailored, versatile pieces, you unlock endless sartorial combinations that transition effortlessly from Parisian atelier meetings to evening galas.",
+                "quote": "Simplicity in wardrobe curation is not about having less; it is about every single piece carrying an absolute intention.",
+                "sections": [
+                  {
+                    "heading": "01. The Architectural Double-Breasted Blazer",
+                    "text": "The anchor of every modern woman's wardrobe is an impeccably tailored black or ivory double-breasted blazer. Look for mid-weight virgin wool or structured crepe with structured power shoulders. It commands instant authority when paired with crisp shirting, yet softens beautifully over liquid silk slip dresses for sunset soirées.",
+                    "wideImage": "/images/model-hero.webp"
+                  },
+                  {
+                    "heading": "02. Liquid Silk Slip & Bias-Cut Drapes",
+                    "text": "Fluidity creates character. A bias-cut silk skirt or midi slip dress in obsidian noir or champagne gold moves with the body, delivering an unforced feminine elegance that rigid synthetic fabrics simply cannot replicate. Wear it barefoot on a seaside balcony or layered beneath a cashmere trench coat in mid-winter.",
+                    "images": [
+                      "/images/tara-pillar-chromatics.webp",
+                      "/images/model-suit.webp"
+                    ]
+                  },
+                  {
+                    "heading": "03. Structured Wide-Leg Tailored Trousers",
+                    "text": "High-rise, deep-pleated wide-leg trousers elongate the silhouette and provide effortless metropolitan ease. When hemmed precisely to skim the floor over pointed leather boots or minimalist sandals, they create an unbroken line of tonal sophistication.",
+                    "wideImage": "/images/model-studio.webp"
+                  }
+                ]
+              },
+              {
+                "id": "european-summer-aesthetics-paris-to-amalfi",
+                "title": "European Summer Aesthetics",
+                "excerpt": "A curated visual diary and packing guide for European summer travels, exploring relaxed linen silhouettes, woven accessories, and sun-kissed palettes.",
+                "category": "LIFESTYLE & TRAVEL",
+                "date": "January 2026",
+                "author": "Tara Verma",
+                "image": "/hero-slide-1.webp",
+                "intro": "Summer across Europe demands a dialogue between relaxed holiday ease and razor-sharp sartorial discipline. Exploring the secret to effortless packing, sun-bleached linen palettes, and transitional day-to-night styling from Paris terraces to the cliffs of Positano.",
+                "quote": "Travel style should never feel like a performance; it should feel like living inside an ethereal cinematic frame.",
+                "sections": [
+                  {
+                    "heading": "01. The Parisian Terrace Morning: Crisp Poplin & Woven Accents",
+                    "text": "Mornings in Saint-Germain require breathable crisp poplin button-downs tucked loosely into relaxed linen shorts. Keep accessories disciplined: a classic woven straw basket, tortoiseshell sunglasses, and unadorned gold hoops.",
+                    "wideImage": "/hero-slide-1.webp"
+                  },
+                  {
+                    "heading": "02. Riviera Sun: Breathable Linens & Sculptural Hats",
+                    "text": "As the Mediterranean sun reaches its peak along the Italian coastline, fluid linen palazzo sets in desert sand and ivory reflect heat while maintaining structured elegance. Natural textures connect the wearer to the surrounding maritime landscape.",
+                    "images": [
+                      "/images/model-roses.webp",
+                      "/images/model-contact.webp"
+                    ]
+                  },
+                  {
+                    "heading": "03. Amalfi Golden Hour: Liquid Satins & Dramatic Gowns",
+                    "text": "When the sun dips behind the cliffside villas of Positano, transition into jewel-toned satins or floor-sweeping crimson gowns. The warm evening sea breeze creates natural movement that makes dinner overlooking the Tyrrhenian Sea unforgettable.",
+                    "wideImage": "/hero-slide-3.webp"
+                  }
+                ]
+              },
+              {
+                "id": "mastering-monochromatic-dressing-tonal-elegance",
+                "title": "Mastering Monochromatic Dressing",
+                "excerpt": "Why wearing varying shades of a single color family creates the most effortless, sophisticated silhouette in modern high-fashion styling.",
+                "category": "FASHION GUIDE",
+                "date": "January 2026",
+                "author": "Tara Verma",
+                "image": "/images/model-hero.webp",
+                "intro": "Monochrome is the highest form of sartorial confidence. Wearing varying shades, textures, and weights of a single color family creates an unbroken vertical line that elongates the silhouette and communicates instant quiet luxury.",
+                "quote": "When color is unified, silhouette, texture, and personal presence take center stage.",
+                "sections": [
+                  {
+                    "heading": "01. The Power of Tactile Texture Contrast",
+                    "text": "The common trap in monochromatic styling is flatness. The antidote is intentional texture clash: pair matte boiled wool with liquid silk satin, coarse cashmere knits with smooth leather, and transparent organza with structured crepe. Light catches each surface differently, creating rich visual depth.",
+                    "wideImage": "/images/model-blazer.webp"
+                  },
+                  {
+                    "heading": "02. The Noir Spectrum: Beyond Flat Black",
+                    "text": "Black is not a single color — it is a spectrum ranging from deep blue-black obsidian to warm charcoal and espresso noir. Layering subtle tone shifts prevents an all-black look from feeling heavy, giving it the dimension of high-fashion editorial portraiture.",
+                    "images": [
+                      "/images/model-hero.webp",
+                      "/images/model-blazer.webp"
+                    ]
+                  },
+                  {
+                    "heading": "03. Champagne Gold & Warm Ivory Palettes",
+                    "text": "For daylight elegance and warm skin tones, monochrome ivory and champagne golds radiate warmth. Pairing cream cashmere with oyster silk trousers creates an angelic, luminous presence that feels distinctly bespoke.",
+                    "wideImage": "/images/model-roses.webp"
+                  }
+                ]
+              }
+            ]
+          },
+          "FashionBlogDetail1": {
+            "authorAvatar": "/images/tara-contact-hero.webp",
+            "homeText": "Home",
+            "journalBreadcrumb": "Blog",
+            "preludeBadge": "CURATORIAL PRELUDE",
+            "quoteCredit": "— Tara Verma · Fashion Stylist",
+            "authorRole": "Fashion Stylist & Atelier Creative Director",
+            "ctaButtonText": "Curate Look with Stylist",
+            "ctaButtonLink": "#contact",
+            "plateCaption": "Editorial Plate · Styled by Tara Verma",
+            "principlesSection": {
+              "badgeLeft": "Tara Verma Editorial Notes",
+              "badgeRight": "CURATORIAL CHECKLIST",
+              "title": "Core Sartorial Principles",
+              "subtitle": "Key architectural rules distilled from this styling study:",
+              "items": [
+                {
+                  "rule": "Rule 01 · Proportions",
+                  "title": "Architectural Silhouette",
+                  "description": "Anchor every outfit with one strong structured piece to maintain intentional balance and visual line."
+                },
+                {
+                  "rule": "Rule 02 · Tactility",
+                  "title": "Intentional Texture Clash",
+                  "description": "Juxtapose matte surfaces like boiled wool and denim with liquid satins and raw mulberries."
+                },
+                {
+                  "rule": "Rule 03 · Discipline",
+                  "title": "Tonal Restraint",
+                  "description": "Restrict each look to two complementary tones to achieve effortless, timeless quiet luxury."
+                }
+              ]
+            },
+            "moreHeading": "More Curations from the Journal"
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "FashionContactForm1": {
+            "categories": [
+              {
+                "label": "Brand Campaign",
+                "subject": "Fashion Brand & Campaign Collaboration"
+              },
+              {
+                "label": "Editorial & Photo",
+                "subject": "Editorial Direction & Photoshoot Collaboration"
+              },
+              {
+                "label": "Ambassadorship",
+                "subject": "Global Brand Ambassador & Runway Booking"
+              },
+              {
+                "label": "Bespoke Styling",
+                "subject": "Bespoke Wardrobe & Red Carpet Curation"
+              },
+              {
+                "label": "General Inquiry",
+                "subject": "General Collaboration & Press Inquiry"
+              }
+            ],
+            "sectionBadge": "",
+            "sectionTitleStart": "Send an Inquiry to ",
+            "sectionTitleHighlight": "Tara Verma",
+            "sectionSubtitle": "Directly connect with Tara Verma for wardrobe styling, red-carpet appearances, or campaign direction.",
+            "formBadge": "",
+            "formTitle": "Collaboration Brief",
+            "scopeLabel": "Select Scope:",
+            "successTitle": "Inquiry Successfully Dispatched",
+            "successMessage": "Tara and her atelier management will respond within 24 business hours.",
+            "nameLabel": "Your Name / Maison",
+            "namePlaceholder": "e.g. Maya Sen",
+            "emailLabel": "Email Address",
+            "emailPlaceholder": "e.g. maya@luxe.com",
+            "subjectLabel": "Collaboration Subject",
+            "subjectPlaceholder": "e.g. Red Carpet Wardrobe Styling / Editorial Campaign",
+            "messageLabel": "Project Scope & Dates",
+            "messagePlaceholder": "Share aesthetic vision, dates, location, and key deliverables...",
+            "submitButtonText": "Submit Inquiry",
+            "submittingText": "Dispatching...",
+            "contactImage": "/images/model-contact.webp",
+            "contactImageAlt": "Tara Verma — Direct Atelier Booking",
+            "mapBadge": "",
+            "mapTitleStart": "Flagship Atelier & ",
+            "mapTitleHighlight": "Showroom",
+            "flagshipCity": "SoHo, New York",
+            "pinBadge": "",
+            "flagshipAddress": "520 Broadway, SoHo · New York, NY 10012",
+            "directionsText": "Directions ↗",
+            "mapEmbedUrl": "https://maps.google.com/maps?q=520%20Broadway%2C%20SoHo%2C%20New%20York%2C%20NY%2010012%2C%20USA&t=&z=15&ie=UTF8&iwloc=&output=embed",
+            "mapDirectionsUrl": "https://maps.google.com/?q=520+Broadway,+New+York,+NY+10012",
+            "socialLinks": {
+              "twitter": "https://twitter.com",
+              "instagram": "https://instagram.com",
+              "facebook": "https://facebook.com"
+            }
+          }
+        }
+      },
+      "ThankYou": {
+        "variants": {
+          "FashionThankYou1": {
+            "homeText": "Home",
+            "bannerImage": "/images/model-contact.webp",
+            "bannerTitle": "Thank You",
+            "cardTitle": "Inquiry Received",
+            "quote": "Every sartorial transformation begins with a single conversation.",
+            "description": "Thank you for reaching out to Tara Verma Haute Atelier. Your consultation brief has been safely received. Our creative team will review your requirements and reach out within 24 hours.",
+            "emailLabel": "Direct Desk:",
+            "email": "xyz@gmail.com",
+            "phoneLabel": "Phone:",
+            "phone": "+1 00000 00000",
+            "buttonText": "Return to Home",
+            "buttonLink": "#home"
+          }
+        }
+      },
+      "SiteChrome": {
+        "variants": {
+          "FashionHeader1": {
+            "brandName": "TARA VERMA",
+            "brandTagline": "HAUTE ATELIER · PARIS",
+            "logo": "/logo-metallic.webp",
+            "navLinks": [
+              {
+                "name": "Home",
+                "path": "#home"
+              },
+              {
+                "name": "About Me",
+                "path": "#about-me"
+              },
+              {
+                "name": "Portfolio",
+                "path": "#portfolio"
+              },
+              {
+                "name": "Services",
+                "path": "#services"
+              },
+              {
+                "name": "Blog",
+                "path": "#blog"
+              },
+              {
+                "name": "Testimonials",
+                "path": "#testimonials"
+              }
+            ],
+            "button": {
+              "text": "Contact Us",
+              "link": "#contact"
+            },
+            "locationsText": "PARIS · MILAN · NEW YORK"
+          },
+          "FashionFooter1": {
+            "description": "An internationally celebrated luxury fashion & lifestyle portfolio honoring haute couture tailoring, bespoke wardrobe architecture, and effortless presence.",
+            "locations": [
+              "PARIS",
+              "MILAN",
+              "NEW YORK",
+              "NEW DELHI"
+            ],
+            "address": {
+              "title": "Flagship Showroom & Atelier",
+              "line1": "520 Broadway, SoHo",
+              "line2": "New York, NY 10012, United States",
+              "emailLabel": "Email:",
+              "email": "xyz@gmail.com",
+              "phoneLabel": "Phone:",
+              "phone": "+1 00000 00000"
+            },
+            "connectTitle": "Connect & Follow",
+            "connectDescription": "Follow Tara Verma for daily front-row lookbooks & styling chronicles.",
+            "socialLinks": {
+              "instagram": "https://instagram.com",
+              "twitter": "https://twitter.com",
+              "facebook": "https://facebook.com",
+              "youtube": "https://youtube.com",
+              "vogueProfile": "https://vogue.com"
+            },
+            "footerLinks": [
+              {
+                "name": "Home",
+                "href": "#home"
+              },
+              {
+                "name": "About Me",
+                "href": "#about-me"
+              },
+              {
+                "name": "Portfolio",
+                "href": "#portfolio"
+              },
+              {
+                "name": "Services",
+                "href": "#services"
+              },
+              {
+                "name": "Blog",
+                "href": "#blog"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              },
+              {
+                "name": "Contact",
+                "href": "#contact"
+              }
+            ],
+            "copyright": "Copyright © 2026 Tara Verma — Fashion & Lifestyle. All Rights Reserved. Powered by",
+            "poweredByName": "lestow",
+            "poweredByLink": "https://lestow.com"
+          }
+        }
+      }
+    },
+    "site": {
+      "title": "Tara Verma — Fashion & Lifestyle Portfolio",
+      "description": "Official fashion and lifestyle portfolio of Tara Verma. High-fashion runway, editorial campaigns, luxury services, and curated lifestyle journal.",
+      "keywords": "Tara Verma, Fashion & Lifestyle, Women's Fashion, Runway Model, Editorial Campaigns, Fashion Services, Lifestyle Blog",
+      "ogTitle": "Tara Verma — Fashion & Lifestyle Portfolio",
+      "ogDescription": "Official fashion and lifestyle portfolio of Tara Verma.",
+      "ogType": "website",
+      "pageTitle": "Tara Verma — Fashion Style & Luxury Lifestyle",
+      "pageDescription": "Official high-fashion and lifestyle portfolio of Tara Verma. High-fashion styling, wardrobe curation, global aesthetics, and bespoke editorial direction."
+    },
+    "ui": {
+      "toggleMenu": "Toggle Navigation Menu",
+      "closeMenu": "Close menu",
+      "scrollTop": "Scroll to top",
+      "closeLightbox": "Close Lightbox",
+      "prevArtwork": "Previous artwork",
+      "nextArtwork": "Next artwork",
+      "marqueeTitle": "Continuous Marquee Reel (Hover to pause)",
+      "socialLabels": {
+        "instagram": "Instagram",
+        "twitter": "Twitter / X",
+        "facebook": "Facebook",
+        "youtube": "YouTube"
+      },
+      "aboutSocialPrefix": "Tara Verma"
+    },
+    "landingSections": [
+      {
+        "id": "home",
+        "component": "hero"
+      },
+      {
+        "id": "about-me",
+        "component": "about"
+      },
+      {
+        "id": "portfolio",
+        "component": "portfolio"
+      },
+      {
+        "id": "services",
+        "component": "services"
+      },
+      {
+        "id": "blog",
+        "component": "blog"
+      },
+      {
+        "id": "testimonials",
+        "component": "testimonials"
+      },
+      {
+        "id": "contact",
+        "component": "contact"
+      }
+    ]
+  }
+}
