@@ -14,7 +14,7 @@ export default function ContactContent() {
     name: "",
     email: "",
     category: categories[0]?.label || "",
-    subject: categories[0]?.subject || "",
+    subject: "",
     message: "",
   };
 
@@ -68,7 +68,7 @@ export default function ContactContent() {
       </section>
 
       {/* Collaboration Form Section */}
-      <section id="collaboration-form" className="pt-0 pb-6 md:pb-8 w-full px-2 sm:px-3 md:px-5 border-b border-[#1C1C1C] overflow-hidden">
+      <section id="collaboration-form" className="pt-0 pb-6 md:pb-8 w-full px-2 sm:px-3 md:px-5 overflow-hidden">
         
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-stretch">
           
@@ -87,7 +87,7 @@ export default function ContactContent() {
               {/* Name & Email */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div className="space-y-1">
-                  <label htmlFor="contact-name" className="block text-[14px] uppercase tracking-wider font-semibold text-[#D8CCA8]">
+                  <label htmlFor="contact-name" className="block text-[12px] uppercase tracking-wider font-semibold text-[#D8CCA8]">
                     {contact.nameLabel} <span className="text-[#C9A96E]">*</span>
                   </label>
                   <input
@@ -103,7 +103,7 @@ export default function ContactContent() {
                 </div>
 
                 <div className="space-y-1">
-                  <label htmlFor="contact-email" className="block text-[14px] uppercase tracking-wider font-semibold text-[#D8CCA8]">
+                  <label htmlFor="contact-email" className="block text-[12px] uppercase tracking-wider font-semibold text-[#D8CCA8]">
                     {contact.emailLabel} <span className="text-[#C9A96E]">*</span>
                   </label>
                   <input
@@ -121,7 +121,7 @@ export default function ContactContent() {
 
               {/* Subject */}
               <div className="space-y-1">
-                <label htmlFor="contact-subject" className="block text-[14px] uppercase tracking-wider font-semibold text-[#D8CCA8]">
+                <label htmlFor="contact-subject" className="block text-[12px] uppercase tracking-wider font-semibold text-[#D8CCA8]">
                   {contact.subjectLabel} <span className="text-[#C9A96E]">*</span>
                 </label>
                 <input
@@ -138,7 +138,7 @@ export default function ContactContent() {
 
               {/* Message */}
               <div className="space-y-1">
-                <label htmlFor="contact-message" className="block text-[14px] uppercase tracking-wider font-semibold text-[#D8CCA8]">
+                <label htmlFor="contact-message" className="block text-[12px] uppercase tracking-wider font-semibold text-[#D8CCA8]">
                   {contact.messageLabel} <span className="text-[#C9A96E]">*</span>
                 </label>
                 <textarea

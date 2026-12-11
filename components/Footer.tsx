@@ -66,7 +66,7 @@ export default function Footer() {
             <p className="text-[14px] text-[#A69C8E] font-light leading-relaxed max-w-sm">
               {footerData.description}
             </p>
-            <div className={`${fonts.mono} pt-0.5 flex flex-wrap items-center gap-2.5 text-[14px] font-normal uppercase tracking-wider text-[#C9A96E]`}>
+            <div className={`${fonts.mono} pt-0.5 flex flex-wrap items-center gap-2.5 text-[12px] font-normal uppercase tracking-wider text-[#C9A96E]`}>
               {footerData.locations.map((loc, idx) => (
                 <span key={loc} className="inline-flex items-center gap-2.5">
                   <span className="inline-flex items-center gap-1.5">
@@ -81,11 +81,11 @@ export default function Footer() {
 
           {/* Atelier Address */}
           <ScrollReveal variant="fade-up" delay={100} className="sm:col-span-1 md:col-span-4 space-y-2">
-            <span className={`${fonts.mono} text-[14px] uppercase tracking-[0.2em] font-semibold text-[#C9A96E] block`}>
+            <span className={`${fonts.mono} text-[12px] uppercase tracking-[0.2em] font-semibold text-[#C9A96E] block`}>
               {footerData.address.title}
             </span>
             <div className="space-y-1 text-[14px] text-[#C4BCB3] font-light">
-              <p className="font-semibold text-white">{footerData.address.line1}</p>
+              <p>{footerData.address.line1}</p>
               <p>{footerData.address.line2}</p>
               <p className="text-[#888] pt-0.5">
                 <span className="text-[#E5C583]">{footerData.address.emailLabel}</span>{" "}
@@ -104,7 +104,7 @@ export default function Footer() {
 
           {/* Social Links */}
           <ScrollReveal variant="fade-up" delay={200} className="sm:col-span-1 md:col-span-3 space-y-2.5 sm:text-left md:text-right">
-            <span className={`${fonts.mono} text-[14px] uppercase tracking-[0.2em] font-semibold text-[#C9A96E] block`}>
+            <span className={`${fonts.mono} text-[12px] uppercase tracking-[0.2em] font-semibold text-[#C9A96E] block`}>
               {footerData.connectTitle}
             </span>
             <p className="text-[#888] text-[14px] font-light">
@@ -132,7 +132,7 @@ export default function Footer() {
         </div>
 
         {/* Navigation Links */}
-        <div className="py-2 border-b border-[#1A1A1A] flex flex-wrap items-center justify-center gap-x-6 sm:gap-x-8 gap-y-2 text-[14px] uppercase tracking-[0.14em] text-[#A69C8E] text-center font-medium">
+        <div className="py-2 border-b border-[#1A1A1A] flex flex-wrap items-center justify-center gap-x-6 sm:gap-x-8 gap-y-2 text-[12px] uppercase tracking-[0.14em] text-[#A69C8E] text-center font-medium">
           {FOOTER_LINKS.map((item) => (
             <Link key={item.href} href={item.href} className="hover:text-[#C9A96E] transition-colors">
               {item.name}

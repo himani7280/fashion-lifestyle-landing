@@ -10,30 +10,43 @@ const PORTRAIT_PLATES: PortraitPlate[] = servicesPageData.portraitArchives.items
 
 export default function ServicesContent() {
   const [selectedPlate, setSelectedPlate] = useState<PortraitPlate | null>(null);
-  const marqueeList = [...PORTRAIT_PLATES, ...PORTRAIT_PLATES];
   const portraitReelRef = useRef<HTMLDivElement>(null);
   const portraitPausedRef = useRef(false);
+  const [repeats, setRepeats] = useState(4);
+
+  // Repeat the plates enough to always overfill the screen, however wide it is
+  useEffect(() => {
+    const updateRepeats = () => {
+      const cycleWidth = PORTRAIT_PLATES.length * (240 + 12);
+      setRepeats(Math.ceil(window.innerWidth / cycleWidth) + 2);
+    };
+    updateRepeats();
+    window.addEventListener("resize", updateRepeats);
+    return () => window.removeEventListener("resize", updateRepeats);
+  }, []);
+
+  const marqueeList = Array.from({ length: repeats }, () => PORTRAIT_PLATES).flat();
 
   useEffect(() => {
-    const el = portraitReelRef.current;
-    if (!el) return;
+    const track = portraitReelRef.current;
+    if (!track) return;
     let rafId: number;
     let pos = 0;
 
     const tick = () => {
-      if (!portraitPausedRef.current && el) {
+      const loopChild = track.children[PORTRAIT_PLATES.length] as HTMLElement | undefined;
+      const cycleWidth = loopChild ? loopChild.offsetLeft - (track.children[0] as HTMLElement).offsetLeft : 0;
+      if (!portraitPausedRef.current && cycleWidth > 0) {
         pos += 0.5;
-        if (pos >= el.scrollWidth / 2) {
-          pos = 0;
-        }
-        el.scrollLeft = pos;
+        if (pos >= cycleWidth) pos -= cycleWidth;
+        track.style.transform = `translate3d(${-pos}px,0,0)`;
       }
       rafId = requestAnimationFrame(tick);
     };
 
     rafId = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(rafId);
-  }, []);
+  }, [repeats]);
 
   const currentPlateIndex = selectedPlate
     ? PORTRAIT_PLATES.findIndex((p) => p.id === selectedPlate.id)
@@ -84,7 +97,7 @@ export default function ServicesContent() {
   const { portraitArchives } = servicesPageData;
 
   return (
-    <div className={`${fonts.body} bg-[#0A0A0A] text-[#F5F0E8] font-normal overflow-x-hidden`}>
+    <div className={`${fonts.body} bg-[#0A0A0A] text-[#F5F0E8] font-normal`}>
       
       {/* Section Heading */}
       <section className="w-full py-6 sm:py-8 md:py-10 px-3 sm:px-5 md:px-7 bg-[#0A0A0A]">
@@ -102,7 +115,7 @@ export default function ServicesContent() {
       </section>
 
       {/* Atelier Services */}
-      <section className="relative w-full overflow-hidden pt-0 pb-8 sm:pb-10 md:pb-12 px-2 sm:px-3 md:px-5 border-b border-[#1C1C1C] bg-[#0A0A0A]">
+      <section className="relative w-full overflow-hidden pt-0 pb-8 sm:pb-10 md:pb-12 px-2 sm:px-3 md:px-5 bg-[#0A0A0A]">
         <div className="w-full space-y-10 sm:space-y-14">
           
           {/* Alternating Service Spreads */}
@@ -137,13 +150,13 @@ export default function ServicesContent() {
                         <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/85 via-transparent to-transparent pointer-events-none" />
 
                         {/* Suite Badge */}
-                        <div className={`${fonts.mono} absolute top-3 right-3 z-10 bg-[#0A0A0A]/90 backdrop-blur-md px-3.5 py-1 rounded-full border border-[#C9A96E]/50 text-[13px] sm:text-[14px] font-normal uppercase tracking-wider text-[#E5C583] whitespace-nowrap`}>
+                        <div className={`${fonts.mono} absolute top-3 right-3 z-10 bg-[#0A0A0A]/90 backdrop-blur-md px-3.5 py-1 rounded-full border border-[#C9A96E]/50 text-[11px] sm:text-[12px] font-normal uppercase tracking-wider text-[#E5C583] whitespace-nowrap`}>
                           {servicesPageData.suitePrefix}{idx + 1}
                         </div>
 
                         {/* Bottom Tag */}
                         <div className="absolute bottom-3.5 inset-x-6 z-10 flex justify-center">
-                          <span className={`${fonts.mono} text-[12px] sm:text-[13px] font-normal uppercase tracking-wider text-[#C9A96E] bg-[#0A0A0A]/90 backdrop-blur-md px-3.5 py-1 rounded-full border border-[#333] whitespace-nowrap max-w-[85%] truncate shadow-lg`}>
+                          <span className={`${fonts.mono} text-[10px] sm:text-[11px] font-normal uppercase tracking-wider text-[#C9A96E] bg-[#0A0A0A]/90 backdrop-blur-md px-3.5 py-1 rounded-full border border-[#333] whitespace-nowrap max-w-[85%] truncate shadow-lg`}>
                             {srv.subtitle}
                           </span>
                         </div>
@@ -158,7 +171,7 @@ export default function ServicesContent() {
                         <span className="text-3xl sm:text-4xl italic text-[#C9A96E] font-light">
                           {roman}.
                         </span>
-                        <span className={`${fonts.mono} text-[13px] sm:text-[14px] uppercase tracking-[0.12em] text-[#C9A96E] font-bold bg-[#141414] px-4 py-1.5 rounded-full border border-[#C9A96E]/30 whitespace-nowrap`}>
+                        <span className={`${fonts.mono} text-[11px] sm:text-[12px] uppercase tracking-[0.12em] text-[#C9A96E] font-bold bg-[#141414] px-4 py-1.5 rounded-full border border-[#C9A96E]/30 whitespace-nowrap`}>
                           {srv.subtitle}
                         </span>
                       </div>
@@ -174,17 +187,11 @@ export default function ServicesContent() {
                       {/* Action Buttons */}
                       <div className="pt-3 flex flex-wrap items-center gap-3">
                         <Link
-                          href={sectionPath("services")}
+                          href={sectionPath("contact")}
                           className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#C9A96E] via-[#DFC18A] to-[#E5C583] hover:from-[#DFC18A] hover:to-[#E5C583] text-[#0A0A0A] font-semibold text-[13px] sm:text-[14px] uppercase tracking-[0.1em] px-5 sm:px-6 py-2.5 sm:py-3 rounded-full transition-all duration-300 shadow-[0_4px_20px_rgba(201,169,110,0.3)] hover:shadow-[0_6px_30px_rgba(201,169,110,0.5)] hover:scale-[1.03] active:scale-[0.98] cursor-pointer whitespace-nowrap"
                         >
                           <span>{servicesPageData.exploreSuitePrefix}{idx + 1}</span>
                           <span>→</span>
-                        </Link>
-                        <Link
-                          href={sectionPath("contact")}
-                          className={`${fonts.mono} text-[14px] font-normal uppercase tracking-wider text-[#C9A96E] hover:text-white transition-colors underline underline-offset-4 py-2 px-1 whitespace-nowrap`}
-                        >
-                          {servicesPageData.directInquiryText}
                         </Link>
                       </div>
 
@@ -201,8 +208,8 @@ export default function ServicesContent() {
 
 
       {/* Portrait Archives Reel */}
-      <section className="relative w-full py-[12px] border-b border-[#1C1C1C] bg-[#070707] overflow-hidden">
-        <ScrollReveal variant="fade-up" className="w-full px-2 sm:px-3 md:px-5 my-[12px] py-[12px] space-y-4">
+      <section className="relative w-screen left-1/2 -translate-x-1/2 py-[12px] overflow-hidden">
+        <ScrollReveal variant="fade-up" className="mx-auto w-full max-w-[1400px] px-2 sm:px-3 md:px-5 my-[12px] py-[12px] space-y-4">
           
           {/* Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 pb-3 border-b border-[#1C1C1C]">
@@ -225,7 +232,7 @@ export default function ServicesContent() {
             ref={portraitReelRef}
             onMouseEnter={() => { portraitPausedRef.current = true; }}
             onMouseLeave={() => { portraitPausedRef.current = false; }}
-            className="flex overflow-x-hidden overflow-y-hidden gap-2.5 sm:gap-3 px-3 py-3 w-full max-w-full"
+            className="flex gap-2.5 sm:gap-3 px-3 py-3 w-max will-change-transform"
           >
             {marqueeList.map((plate, index) => (
               <div
@@ -245,7 +252,7 @@ export default function ServicesContent() {
                   />
 
                   {/* Plate Number */}
-                  <div className={`${fonts.mono} absolute top-2.5 left-2.5 z-10 bg-[#0A0A0A]/90 backdrop-blur-md text-[#C9A96E] text-[13px] sm:text-[14px] font-normal tracking-wider px-2.5 py-0.5 rounded border border-[#C9A96E]/40 shadow-md`}>
+                  <div className={`${fonts.mono} absolute top-2.5 left-2.5 z-10 bg-[#0A0A0A]/90 backdrop-blur-md text-[#C9A96E] text-[11px] sm:text-[12px] font-normal tracking-wider px-2.5 py-0.5 rounded border border-[#C9A96E]/40 shadow-md`}>
                     {plate.plateNumber}
                   </div>
 
@@ -259,7 +266,7 @@ export default function ServicesContent() {
 
                 {/* Caption */}
                 <div className="px-1 space-y-1">
-                  <div className={`${fonts.mono} flex items-center justify-between text-[13px] sm:text-[14px] font-normal uppercase tracking-wider text-[#999]`}>
+                  <div className={`${fonts.mono} flex items-center justify-between text-[11px] sm:text-[12px] font-normal uppercase tracking-wider text-[#999]`}>
                     <span>{plate.location}</span>
                     <span>{plate.year}</span>
                   </div>
@@ -306,7 +313,7 @@ export default function ServicesContent() {
             {/* Top Bar */}
             <div className="absolute top-4 left-4 right-4 z-30 flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <span className={`${fonts.mono} bg-[#0A0A0A]/90 backdrop-blur-md px-3.5 py-1 rounded-full border border-[#C9A96E]/50 text-[13px] sm:text-[14px] font-normal uppercase tracking-wider text-[#E5C583]`}>
+                <span className={`${fonts.mono} bg-[#0A0A0A]/90 backdrop-blur-md px-3.5 py-1 rounded-full border border-[#C9A96E]/50 text-[11px] sm:text-[12px] font-normal uppercase tracking-wider text-[#E5C583]`}>
                   {currentPlateIndex + 1} / {PORTRAIT_PLATES.length}
                 </span>
                 <span className={`${fonts.mono} text-[13px] sm:text-[14px] font-normal text-white/90 hidden sm:inline-block bg-[#0A0A0A]/70 px-3 py-1 rounded-full border border-white/10`}>

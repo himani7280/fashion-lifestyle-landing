@@ -23,7 +23,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className="scroll-smooth antialiased text-[16px] font-normal overflow-x-clip max-w-full w-full"
+      className="scroll-smooth antialiased text-[16px] font-normal overflow-x-clip"
     >
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,10 +31,10 @@ export default function RootLayout({
         <link href={fonts.googleFontsUrl} rel="stylesheet" />
       </head>
       <body
-        className={`${fonts.body} min-h-screen flex flex-col bg-[#0A0A0A] text-[#F5F0E8] text-[14px] font-normal leading-[1.6] selection:bg-[#C9A96E] selection:text-[#0A0A0A] overflow-x-clip max-w-full w-full relative`}
+        className={`${fonts.body} min-h-screen flex flex-col bg-[#0A0A0A] text-[#F5F0E8] text-[14px] font-normal leading-[1.6] selection:bg-[#C9A96E] selection:text-[#0A0A0A] overflow-x-clip relative`}
       >
         <Header />
-        <main className="flex-1 mx-auto w-full max-w-[1400px] overflow-x-hidden min-w-0">{children}</main>
+        <main className="flex-1 w-full overflow-x-hidden min-w-0">{children}</main>
         <Footer />
       </body>
     </html>

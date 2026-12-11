@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { portfolioHero, portfolioPageData, portfolioItems, PortfolioItem, fonts, getObjectPosClass, getColorBgClass, ui } from "@/data/fashionData";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -8,6 +8,28 @@ import ScrollReveal from "@/components/ScrollReveal";
 export default function PortfolioContent() {
   const [selectedItem, setSelectedItem] = useState<PortfolioItem | null>(null);
   const portfolio = portfolioItems;
+  const [mobileIdx, setMobileIdx] = useState(0);
+  const touchStartX = useRef<number | null>(null);
+  const swiped = useRef(false);
+
+  const goMobile = (dir: number) => {
+    setMobileIdx((i) => (i + dir + portfolio.length) % portfolio.length);
+  };
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    touchStartX.current = e.touches[0].clientX;
+    swiped.current = false;
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX.current;
+    touchStartX.current = null;
+    if (Math.abs(dx) > 40) {
+      swiped.current = true;
+      goMobile(dx < 0 ? 1 : -1);
+    }
+  };
 
   const currentIndex = selectedItem
     ? portfolio.findIndex((p) => p.id === selectedItem.id)
@@ -95,7 +117,55 @@ export default function PortfolioContent() {
       {/* Bento Gallery Grid */}
       <div className="w-full pt-0 pb-8 sm:pb-10 md:pb-12 px-2 sm:px-3 md:px-5">
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 sm:gap-4">
+
+        {/* Mobile: one image at a time */}
+        <div className="md:hidden">
+          <div
+            className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-[#121212] border border-[#C9A96E]/30 shadow-xl"
+            onTouchStart={handleTouchStart}
+            onTouchEnd={handleTouchEnd}
+          >
+            <Image
+              key={portfolio[mobileIdx].id}
+              src={portfolio[mobileIdx].image}
+              alt={portfolio[mobileIdx].title}
+              fill
+              sizes="100vw"
+              quality={90}
+              onClick={() => { if (!swiped.current) setSelectedItem(portfolio[mobileIdx]); }}
+              style={{ objectPosition: portfolio[mobileIdx].objectPosition }}
+              className="object-cover cursor-pointer"
+            />
+            <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/80 to-transparent pointer-events-none" />
+            <h3 className={`${fonts.heading} absolute bottom-4 inset-x-4 text-center text-lg font-bold text-white drop-shadow-md pointer-events-none`}>
+              {portfolio[mobileIdx].title}
+            </h3>
+          </div>
+
+          <div className="mt-4 flex items-center justify-between gap-4">
+            <button
+              type="button"
+              onClick={() => goMobile(-1)}
+              aria-label={ui.prevArtwork}
+              className="w-11 h-11 rounded-full bg-[#0A0A0A] border border-[#C9A96E]/60 text-[#E5C583] flex items-center justify-center text-2xl active:scale-95 transition-transform cursor-pointer"
+            >
+              ‹
+            </button>
+            <span className={`${fonts.mono} text-[12px] tracking-wider text-[#E5C583]`}>
+              {mobileIdx + 1} / {portfolio.length}
+            </span>
+            <button
+              type="button"
+              onClick={() => goMobile(1)}
+              aria-label={ui.nextArtwork}
+              className="w-11 h-11 rounded-full bg-[#0A0A0A] border border-[#C9A96E]/60 text-[#E5C583] flex items-center justify-center text-2xl active:scale-95 transition-transform cursor-pointer"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+
+        <div className="hidden md:grid md:grid-cols-3 gap-3.5 sm:gap-4">
           {portfolio.map((item, idx) => {
             const layout = getCardLayout(idx);
               return (

@@ -132,25 +132,25 @@
           "FashionHomeHero1": {
             "slides": [
               {
-                "image": "/images/hero-slide-new-1.jpg",
+                "image": "/hero-slide-1.webp",
                 "alt": "Tara Verma — Parisian Beret & Riviera Blue Silhouette",
                 "line1": "Hi,",
                 "line2": "I'm Tara Verma",
-                "objectPosition": "50% 15%"
+                "objectPosition": "50% 20%"
               },
               {
-                "image": "/images/hero-slide-new-2.jpg",
+                "image": "/images/model-hero.webp",
                 "alt": "Tara Verma — Haute Couture Noir & Chromatics",
                 "line1": "Haute",
                 "line2": "Couture",
-                "objectPosition": "50% 50%"
+                "objectPosition": "50% 20%"
               },
               {
-                "image": "/images/hero-slide-new-3.jpg",
+                "image": "/hero-slide-3.webp",
                 "alt": "Tara Verma — Metropolitan Night Glow & Cashmere",
                 "line1": "Gala",
                 "line2": "Opulence",
-                "objectPosition": "65% 30%"
+                "objectPosition": "50% 20%"
               }
             ]
           },
@@ -1106,7 +1106,7 @@
             "nameLabel": "Your Name / Maison",
             "namePlaceholder": "e.g. Maya Sen",
             "emailLabel": "Email Address",
-            "emailPlaceholder": "e.g. maya@luxe.com",
+            "emailPlaceholder": "e.g. info@xyz.com",
             "subjectLabel": "Collaboration Subject",
             "subjectPlaceholder": "e.g. Red Carpet Wardrobe Styling / Editorial Campaign",
             "messageLabel": "Project Scope & Dates",
@@ -1142,7 +1142,7 @@
             "quote": "Every sartorial transformation begins with a single conversation.",
             "description": "Thank you for reaching out to Tara Verma Haute Atelier. Your consultation brief has been safely received. Our creative team will review your requirements and reach out within 24 hours.",
             "emailLabel": "Direct Desk:",
-            "email": "xyz@gmail.com",
+            "email": "info@xyz.com",
             "phoneLabel": "Phone:",
             "phone": "+1 00000 00000",
             "buttonText": "Return to Home",
@@ -1174,10 +1174,6 @@
                 "path": "#services"
               },
               {
-                "name": "Blog",
-                "path": "#blog"
-              },
-              {
                 "name": "Testimonials",
                 "path": "#testimonials"
               }
@@ -1201,7 +1197,7 @@
               "line1": "520 Broadway, SoHo",
               "line2": "New York, NY 10012, United States",
               "emailLabel": "Email:",
-              "email": "xyz@gmail.com",
+              "email": "info@xyz.com",
               "phoneLabel": "Phone:",
               "phone": "+1 00000 00000"
             },
@@ -1230,10 +1226,6 @@
               {
                 "name": "Services",
                 "href": "#services"
-              },
-              {
-                "name": "Blog",
-                "href": "#blog"
               },
               {
                 "name": "Testimonials",
@@ -1293,10 +1285,6 @@
       {
         "id": "services",
         "component": "services"
-      },
-      {
-        "id": "blog",
-        "component": "blog"
       },
       {
         "id": "testimonials",

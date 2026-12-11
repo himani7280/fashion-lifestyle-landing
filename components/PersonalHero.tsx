@@ -26,7 +26,7 @@ export default function PersonalHero() {
   return (
     <section className="relative w-full overflow-hidden">
       {/* Hero Container */}
-      <div className="relative w-full overflow-hidden bg-black shadow-2xl h-[220px] min-[420px]:h-[260px] sm:h-[320px] md:h-[380px] lg:h-[440px] xl:h-[490px] flex items-end">
+      <div className="relative w-full overflow-hidden bg-black shadow-2xl h-[70svh] min-h-[420px] sm:h-[75svh] sm:min-h-[480px] lg:h-[85svh] lg:min-h-[560px] max-h-[960px] flex items-end">
         
         {/* Carousel Slides */}
         {HERO_SLIDES.map((slide, idx) => {
@@ -43,11 +43,10 @@ export default function PersonalHero() {
                 alt={slide.alt}
                 fill
                 priority={idx === 0}
+                quality={90}
                 sizes="100vw"
                 style={{ objectPosition: slide.objectPosition }}
-                className={`object-cover ${getObjectPosClass(slide.objectPosition)} w-full h-full transition-transform duration-7000 ease-out ${
-                  isActive ? "scale-105" : "scale-100"
-                }`}
+                className={`object-cover ${getObjectPosClass(slide.objectPosition)} w-full h-full`}
               />
 
               {/* Vignette */}
@@ -60,7 +59,8 @@ export default function PersonalHero() {
         <div className="absolute inset-x-0 bottom-0 h-10 sm:h-12 md:h-16 lg:h-20 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/40 to-transparent pointer-events-none z-20" />
 
         {/* Slide Indicators */}
-        <div className="absolute bottom-3 right-2.5 sm:bottom-4 sm:right-3 md:bottom-6 md:right-4 lg:bottom-8 lg:right-6 z-30 flex items-center gap-1.5 sm:gap-2">
+        <div className="absolute inset-0 z-30 mx-auto w-full max-w-[1400px] pointer-events-none">
+        <div className="absolute bottom-3 right-2.5 sm:bottom-4 sm:right-3 md:bottom-6 md:right-4 lg:bottom-8 lg:right-6 flex items-center gap-1.5 sm:gap-2 pointer-events-auto">
           {HERO_SLIDES.map((_, i) => (
             <button
               key={i}
@@ -75,9 +75,10 @@ export default function PersonalHero() {
             />
           ))}
         </div>
+        </div>
 
         {/* Slide Title */}
-        <div className="relative z-30 w-full px-2 sm:px-3 md:px-5 pb-3 sm:pb-5 md:pb-8 lg:pb-10 flex items-end justify-start pointer-events-none">
+        <div className="relative z-30 mx-auto w-full max-w-[1400px] px-2 sm:px-3 md:px-5 pb-3 sm:pb-5 md:pb-8 lg:pb-10 flex items-end justify-start pointer-events-none">
           <h1
             key={currentIdx}
             className={`${fonts.heading} text-2xl min-[420px]:text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black tracking-tight leading-[1.1] pb-1.5 sm:pb-2 text-left select-none pointer-events-auto bg-gradient-to-r from-[#C9A96E] via-[#DFC18A] to-[#E5C583] bg-clip-text text-transparent drop-shadow-[0_4px_30px_rgba(0,0,0,0.9)] animate-fade-in transition-all duration-700 max-w-full break-words`}

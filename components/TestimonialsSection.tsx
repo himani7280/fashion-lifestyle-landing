@@ -1,40 +1,53 @@
 "use client";
 
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import ScrollReveal from "@/components/ScrollReveal";
 import { testimonials, testimonialsSectionData, fonts, ui } from "@/data/fashionData";
 
 export default function TestimonialsSection() {
-  // Duplicate list for seamless marquee
-  const endorsementMarqueeList = [...testimonials, ...testimonials];
-  const reelRef = useRef<HTMLDivElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
   const pausedRef = useRef(false);
+  const [repeats, setRepeats] = useState(4);
 
+  // Repeat the list enough to always overfill the screen, however wide it is
   useEffect(() => {
-    const el = reelRef.current;
-    if (!el) return;
+    const updateRepeats = () => {
+      const cycleWidth = testimonials.length * (360 + 20);
+      setRepeats(Math.ceil(window.innerWidth / cycleWidth) + 2);
+    };
+    updateRepeats();
+    window.addEventListener("resize", updateRepeats);
+    return () => window.removeEventListener("resize", updateRepeats);
+  }, []);
+
+  const endorsementMarqueeList = Array.from({ length: repeats }, () => testimonials).flat();
+
+  // Move with transform (sub-pixel safe) instead of scrollLeft
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
     let rafId: number;
     let pos = 0;
 
     const tick = () => {
-      if (!pausedRef.current && el) {
+      const loopChild = track.children[testimonials.length] as HTMLElement | undefined;
+      const cycleWidth = loopChild ? loopChild.offsetLeft - (track.children[0] as HTMLElement).offsetLeft : 0;
+      if (!pausedRef.current && cycleWidth > 0) {
         pos += 0.6;
-        if (pos >= el.scrollWidth / 2) {
-          pos = 0;
-        }
-        el.scrollLeft = pos;
+        if (pos >= cycleWidth) pos -= cycleWidth;
+        track.style.transform = `translate3d(${-pos}px,0,0)`;
       }
       rafId = requestAnimationFrame(tick);
     };
 
     rafId = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(rafId);
-  }, []);
+  }, [repeats]);
 
   return (
-    <section className="relative w-full py-8 sm:py-10 md:py-12 px-2 sm:px-3 md:px-5 border-b border-[#1C1C1C] bg-[#070707] overflow-hidden select-none">
-      <ScrollReveal variant="fade-up" className="w-full space-y-3 mb-6">
+    <section className="relative w-full py-8 sm:py-10 md:py-12 px-2 sm:px-3 md:px-5 overflow-hidden select-none">
+      <ScrollReveal variant="fade-up" className="mx-auto w-full max-w-[1400px] space-y-3 mb-6">
         
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 pb-3 border-b border-[#1C1C1C]">
@@ -54,10 +67,10 @@ export default function TestimonialsSection() {
       {/* Marquee Reel */}
       <ScrollReveal variant="fade-up" delay={120} className="w-full overflow-hidden select-none py-2 sm:py-3 min-w-0">
         <div
-          ref={reelRef}
+          ref={trackRef}
           onMouseEnter={() => { pausedRef.current = true; }}
           onMouseLeave={() => { pausedRef.current = false; }}
-          className="flex overflow-x-hidden overflow-y-hidden gap-3.5 sm:gap-5 px-2 py-3 w-full max-w-full"
+          className="flex gap-3.5 sm:gap-5 px-2 py-3 w-max will-change-transform"
           title={ui.marqueeTitle}
         >
           {endorsementMarqueeList.map((t, index) => (
@@ -91,11 +104,11 @@ export default function TestimonialsSection() {
                   <h4 className={`${fonts.heading} text-[15px] sm:text-base font-bold text-white group-hover:text-[#E5C583] transition-colors leading-tight truncate`}>
                     {t.author}
                   </h4>
-                  <p className="text-[12px] uppercase tracking-wider text-[#C9A96E] font-medium leading-tight truncate mt-0.5">
+                  <p className="text-[11px] uppercase tracking-wider text-[#C9A96E] font-medium leading-tight truncate mt-0.5">
                     {t.role}
                   </p>
                   {t.city && (
-                    <p className={`${fonts.mono} text-[11px] font-normal uppercase tracking-widest text-[#777] leading-none mt-1`}>
+                    <p className={`${fonts.mono} text-[10px] font-normal uppercase tracking-widest text-[#777] leading-none mt-1`}>
                       {t.city}
                     </p>
                   )}

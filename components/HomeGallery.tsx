@@ -69,7 +69,7 @@ export default function HomeGallery() {
   };
 
   return (
-    <section className="w-full overflow-hidden py-8 sm:py-10 md:py-12 px-2 sm:px-3 md:px-5 border-t border-[#1C1C1C] bg-[#0A0A0A]">
+    <section className="w-full overflow-hidden py-8 sm:py-10 md:py-12 px-2 sm:px-3 md:px-5 bg-[#0A0A0A]">
       <div className="w-full space-y-4 sm:space-y-5">
         
         {/* Section Header */}

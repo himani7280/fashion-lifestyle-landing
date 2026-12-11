@@ -13,7 +13,7 @@ export default function AboutContent() {
     <div className={`${fonts.body} bg-[#0A0A0A] text-[#F5F0E8] font-normal overflow-x-hidden`}>
       
       {/* Section Heading */}
-      <section className="w-full py-6 sm:py-8 md:py-10 px-3 sm:px-5 md:px-7 bg-[#0A0A0A]">
+      <section className="w-full py-6 sm:py-8 md:py-10 px-2 sm:px-3 md:px-5 bg-[#0A0A0A]">
         <h1 className={`${fonts.heading} text-center text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight`}>
               {aboutHero.titleStart}{" "}
               <em className="font-normal italic bg-gradient-to-r from-[#C9A96E] via-[#DFC18A] to-[#E5C583] bg-clip-text text-transparent">
@@ -23,7 +23,7 @@ export default function AboutContent() {
       </section>
 
       {/* About & Mission */}
-      <section className="pt-0 relative w-full overflow-hidden pb-8 sm:pb-10 md:pb-12 px-2 sm:px-3 md:px-5 border-b border-[#1C1C1C]">
+      <section className="pt-0 relative w-full overflow-hidden pb-8 sm:pb-10 md:pb-12 px-2 sm:px-3 md:px-5">
         
         {/* Mission Split */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 xl:gap-20 items-stretch">
@@ -44,8 +44,8 @@ export default function AboutContent() {
           </ScrollReveal>
 
           {/* Right Narrative */}
-          <ScrollReveal variant="fade-right" delay={120} className="lg:col-span-7 flex flex-col justify-between space-y-5 text-left">
-            <h2 className={`${fonts.heading} text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight`}>
+          <ScrollReveal variant="fade-right" delay={120} className="lg:col-span-7 flex flex-col justify-start space-y-5 text-left">
+            <h2 className={`${fonts.heading} text-2xl sm:text-3xl md:text-4xl font-bold text-white leading-tight`}>
               {aboutPageData.missionTitle}
             </h2>
 
