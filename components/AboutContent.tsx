@@ -30,7 +30,7 @@ export default function AboutContent() {
           
           {/* Left Portrait */}
           <ScrollReveal variant="fade-left" className="lg:col-span-5 flex flex-col">
-            <div className="relative w-full aspect-[4/3] sm:aspect-[1/1] lg:aspect-auto lg:h-full flex-1 min-h-[220px] sm:min-h-[320px] lg:min-h-0 overflow-hidden rounded-2xl bg-[#111111] border border-[#262626] shadow-[0_16px_50px_rgba(0,0,0,0.85)] group">
+            <div className="relative w-full aspect-[4/3] sm:max-h-[440px] md:max-h-[480px] lg:max-h-none lg:aspect-auto lg:h-full flex-1 min-h-[220px] lg:min-h-0 overflow-hidden rounded-2xl bg-[#111111] border border-[#262626] shadow-[0_16px_50px_rgba(0,0,0,0.85)] group">
               <Image
                 src={aboutPageData.image}
                 alt={aboutPageData.imageAlt}

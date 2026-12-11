@@ -135,7 +135,7 @@ export default function ServicesContent() {
                     
                     {/* Image Column */}
                     <div className={`lg:col-span-5 relative flex flex-col ${isEven ? "lg:order-2" : "lg:order-1"}`}>
-                      <div className="relative w-full h-[200px] min-[420px]:h-[240px] sm:h-[320px] lg:h-full min-h-[200px] sm:min-h-[280px] lg:min-h-0 rounded-2xl overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.85)] border border-[#C9A96E]/30 group bg-[#161616] flex-1">
+                      <div className="relative w-full h-[200px] min-[420px]:h-[240px] sm:h-[300px] md:h-[340px] lg:h-full min-h-[200px] lg:min-h-0 rounded-2xl overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.85)] border border-[#C9A96E]/30 group bg-[#161616] flex-1">
                         {/* Corner Accents */}
                         <div className="absolute top-2.5 left-2.5 w-4 h-4 border-t-2 border-l-2 border-[#C9A96E] z-20 pointer-events-none" />
                         <div className="absolute bottom-2.5 right-2.5 w-4 h-4 border-b-2 border-r-2 border-[#C9A96E] z-20 pointer-events-none" />
@@ -291,7 +291,7 @@ export default function ServicesContent() {
         >
           {/* Main Photo Container */}
           <div
-            className="relative max-w-5xl w-full h-[82vh] sm:h-[88vh] rounded-3xl overflow-hidden border border-[#C9A96E]/40 bg-[#0E0E0E] shadow-[0_25px_70px_rgba(0,0,0,0.98)] flex items-center justify-center group"
+            className="relative max-w-5xl w-full h-[82svh] sm:h-[88svh] rounded-3xl overflow-hidden border border-[#C9A96E]/40 bg-[#0E0E0E] shadow-[0_25px_70px_rgba(0,0,0,0.98)] flex items-center justify-center group"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Active Image */}

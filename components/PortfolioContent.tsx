@@ -80,18 +80,18 @@ export default function PortfolioContent() {
 
   const getCardLayout = (index: number) => {
     const pattern12 = [
-      { colSpan: "md:col-span-2", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-2", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-2", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
-      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[280px] md:h-[320px]" },
+      { colSpan: "md:col-span-2", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-2", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-2", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
+      { colSpan: "md:col-span-1", height: "h-[180px] min-[420px]:h-[220px] sm:h-[260px] md:h-[240px] lg:h-[300px] xl:h-[360px]" },
     ];
     return pattern12[index % 12];
   };
@@ -121,7 +121,7 @@ export default function PortfolioContent() {
         {/* Mobile: one image at a time */}
         <div className="md:hidden">
           <div
-            className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-[#121212] border border-[#C9A96E]/30 shadow-xl"
+            className="relative w-full aspect-[4/5] max-h-[65svh] rounded-2xl overflow-hidden bg-[#121212] border border-[#C9A96E]/30 shadow-xl"
             onTouchStart={handleTouchStart}
             onTouchEnd={handleTouchEnd}
           >
@@ -223,7 +223,7 @@ export default function PortfolioContent() {
         >
           {/* Main Photo Container */}
           <div
-            className="relative max-w-5xl w-full h-[82vh] sm:h-[88vh] rounded-3xl overflow-hidden border border-[#C9A96E]/40 bg-[#0E0E0E] shadow-[0_25px_70px_rgba(0,0,0,0.98)] flex items-center justify-center group"
+            className="relative max-w-5xl w-full h-[82svh] sm:h-[88svh] rounded-3xl overflow-hidden border border-[#C9A96E]/40 bg-[#0E0E0E] shadow-[0_25px_70px_rgba(0,0,0,0.98)] flex items-center justify-center group"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Active Image */}

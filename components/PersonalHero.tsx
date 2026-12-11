@@ -26,7 +26,7 @@ export default function PersonalHero() {
   return (
     <section className="relative w-full overflow-hidden">
       {/* Hero Container */}
-      <div className="relative w-full overflow-hidden bg-black shadow-2xl h-[70svh] min-h-[420px] sm:h-[75svh] sm:min-h-[480px] lg:h-[85svh] lg:min-h-[560px] max-h-[960px] flex items-end">
+      <div className="relative w-full overflow-hidden bg-black shadow-2xl h-[32svh] min-h-[220px] sm:h-[65svh] sm:min-h-[440px] md:h-[72svh] lg:h-[82svh] lg:min-h-[540px] max-h-[900px] flex items-end">
         
         {/* Carousel Slides */}
         {HERO_SLIDES.map((slide, idx) => {
