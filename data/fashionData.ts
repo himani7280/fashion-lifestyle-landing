@@ -122,18 +122,61 @@ export interface BlogPostItem {
 
 const sections = fashionDataJson.Fashion.sections;
 
-export const homeHero = sections.Hero.variants.FashionHomeHero1;
-export const aboutHero = sections.Hero.variants.FashionAboutHero1;
-export const portfolioHero = sections.Hero.variants.FashionPortfolioHero1;
-export const servicesHero = sections.Hero.variants.FashionServicesHero1;
-export const blogHero = sections.Hero.variants.FashionBlogHero1;
-export const contactHero = sections.Hero.variants.FashionContactHero1;
+// Layout-only values (not editable by the user), so they live in code, not in data.json.
+const DEFAULT_OBJECT_POSITION = "50% 20%";
 
-export const personalBrand: PersonalBrand = sections.About.variants.FashionAbout1;
-export const aboutPageData = sections.AboutPage.variants.FashionAboutPage1;
+const HERO_SLIDE_POSITIONS = ["50% 20%", "50% 20%", "50% 20%"];
+const ABOUT_HERO_POSITION = "50% 20%";
+const PORTFOLIO_HERO_POSITION = "50% 32%";
+const SERVICES_HERO_POSITION = "50% 8%";
+const ABOUT_SPOTLIGHT_POSITION = "50% 28%";
+
+const PILLAR_POSITIONS: Record<string, string> = {
+  tailoring: "50% 8%",
+  chromatics: "50% 10%",
+};
+
+const PORTFOLIO_POSITIONS: Record<string, string> = {
+  "port-4": "50% 8%",
+};
+
+const heroVariants = sections.Hero.variants;
+const aboutPage = sections.AboutPage.variants.FashionAboutPage1;
+const galleryPage = sections.Gallery.variants.FashionGalleryPage1;
+
+export const homeHero = {
+  ...heroVariants.FashionHomeHero1,
+  slides: heroVariants.FashionHomeHero1.slides.map((slide, index) => ({
+    ...slide,
+    objectPosition: HERO_SLIDE_POSITIONS[index] ?? DEFAULT_OBJECT_POSITION,
+  })),
+};
+export const aboutHero = { ...heroVariants.FashionAboutHero1, objectPosition: ABOUT_HERO_POSITION };
+export const portfolioHero = { ...heroVariants.FashionPortfolioHero1, objectPosition: PORTFOLIO_HERO_POSITION };
+export const servicesHero = { ...heroVariants.FashionServicesHero1, objectPosition: SERVICES_HERO_POSITION };
+export const blogHero = heroVariants.FashionBlogHero1;
+export const contactHero = heroVariants.FashionContactHero1;
+
+export const personalBrand: PersonalBrand = {
+  ...sections.About.variants.FashionAbout1,
+  objectPosition: ABOUT_SPOTLIGHT_POSITION,
+};
+export const aboutPageData = {
+  ...aboutPage,
+  pillarsSection: {
+    ...aboutPage.pillarsSection,
+    items: aboutPage.pillarsSection.items.map((item): Pillar => ({
+      ...item,
+      objectPosition: PILLAR_POSITIONS[item.id],
+    })),
+  },
+};
 export const homeGalleryData = sections.Gallery.variants.FashionGallery1;
-export const portfolioPageData = sections.Gallery.variants.FashionGalleryPage1;
-export const portfolioItems: PortfolioItem[] = sections.Gallery.variants.FashionGalleryPage1.items;
+export const portfolioItems: PortfolioItem[] = galleryPage.items.map((item) => ({
+  ...item,
+  objectPosition: PORTFOLIO_POSITIONS[item.id] ?? DEFAULT_OBJECT_POSITION,
+}));
+export const portfolioPageData = { ...galleryPage, items: portfolioItems };
 export const servicesPageData = sections.Services.variants.FashionServicesPage1;
 export const services: ServiceItem[] = sections.Services.variants.FashionServicesPage1.items;
 export const serviceDetailsData = sections.Services.variants.FashionServiceDetail1;

@@ -135,22 +135,19 @@
                 "image": "/hero-slide-1.webp",
                 "alt": "Tara Verma — Parisian Beret & Riviera Blue Silhouette",
                 "line1": "Hi,",
-                "line2": "I'm Tara Verma",
-                "objectPosition": "50% 20%"
+                "line2": "I'm Tara Verma"
               },
               {
                 "image": "/images/model-hero.webp",
                 "alt": "Tara Verma — Haute Couture Noir & Chromatics",
                 "line1": "Haute",
-                "line2": "Couture",
-                "objectPosition": "50% 20%"
+                "line2": "Couture"
               },
               {
                 "image": "/hero-slide-3.webp",
                 "alt": "Tara Verma — Metropolitan Night Glow & Cashmere",
                 "line1": "Gala",
-                "line2": "Opulence",
-                "objectPosition": "50% 20%"
+                "line2": "Opulence"
               }
             ]
           },
@@ -161,12 +158,10 @@
             "homeText": "Home",
             "breadcrumb": "About Me",
             "titleStart": "About",
-            "titleHighlight": "Me",
-            "objectPosition": "50% 20%"
+            "titleHighlight": "Me"
           },
           "FashionPortfolioHero1": {
             "image": "/images/tara-pillar-global.webp",
-            "objectPosition": "50% 32%",
             "homeText": "Home",
             "breadcrumb": "Portfolio",
             "titleStart": "Portfolio",
@@ -176,7 +171,6 @@
             "title": "Services",
             "subtitle": "High-Fashion Styling & Brand Direction",
             "image": "/images/model-suit.webp",
-            "objectPosition": "50% 8%",
             "homeText": "Home",
             "breadcrumb": "Services",
             "titleStart": "Services",
@@ -204,7 +198,6 @@
           "FashionAbout1": {
             "name": "TARA VERMA",
             "heroImage": "/images/model-hero.webp",
-            "objectPosition": "50% 28%",
             "badge": "",
             "spotlightTitleStart": "The Journey of ",
             "spotlightTitleHighlight": "Sartorial Storytelling",
@@ -306,8 +299,7 @@
                   "tagline": "Fluid Feminine Movement",
                   "description": "A deliberate dialogue between masculine sharpness and feminine fluidity. Pairing razor-sharp double-breasted blazers with liquid silk slip drapes creates an unforgettable sartorial tension.",
                   "quote": "Contrast creates character: structured strength softened by fluid grace.",
-                  "image": "/images/model-suit.webp",
-                  "objectPosition": "50% 8%"
+                  "image": "/images/model-suit.webp"
                 },
                 {
                   "id": "chromatics",
@@ -317,8 +309,7 @@
                   "tagline": "Timeless Chromatic Dialogue",
                   "description": "Obsidian noir forms the timeless canvas, brought to life through luminous champagne golds, warm ivory, and rich desert neutrals that flatter every skin tone in any lighting.",
                   "quote": "Color is psychological; the right tonal harmony gives commanding presence.",
-                  "image": "/images/tara-pillar-chromatics.webp",
-                  "objectPosition": "50% 10%"
+                  "image": "/images/tara-pillar-chromatics.webp"
                 },
                 {
                   "id": "global",
@@ -362,7 +353,6 @@
                 "id": "port-1",
                 "title": "Palace Balcony Sunset Edit",
                 "image": "/images/model-hero.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Golden Amber",
@@ -378,7 +368,6 @@
                 "id": "port-2",
                 "title": "Summer Riviera Linen Aesthetic",
                 "image": "/images/tara-pillar-global.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Emerald Glaze",
@@ -394,7 +383,6 @@
                 "id": "port-3",
                 "title": "Emerald Silk Parisian Runway",
                 "image": "/hero-slide-1.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Crimson Silk",
@@ -410,7 +398,6 @@
                 "id": "port-4",
                 "title": "Milanese Tailored Silk Suiting",
                 "image": "/images/model-suit.webp",
-                "objectPosition": "50% 8%",
                 "variants": [
                   {
                     "name": "Haute Sapphire",
@@ -426,7 +413,6 @@
                 "id": "port-5",
                 "title": "Architectural Houndstooth Power Blazer",
                 "image": "/images/model-blazer.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Rose Petal",
@@ -442,7 +428,6 @@
                 "id": "port-6",
                 "title": "Scarlet & Gold Gala Balcony Gown",
                 "image": "/hero-slide-3.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Tuxedo Black",
@@ -458,7 +443,6 @@
                 "id": "port-7",
                 "title": "Atelier Cashmere Knitwear & Silk",
                 "image": "/images/model-studio.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Monochrome Silver",
@@ -474,7 +458,6 @@
                 "id": "port-8",
                 "title": "Contemporary Metropolitan Power Tailoring",
                 "image": "/images/model-contact.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Bespoke Bronze",
@@ -490,7 +473,6 @@
                 "id": "port-9",
                 "title": "Venice Red Carpet Reception Gown",
                 "image": "/images/model-red-gown-clean.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Desert Sand",
@@ -506,7 +488,6 @@
                 "id": "port-10",
                 "title": "Structured Obsidian Tuxedo Ensemble",
                 "image": "/images/model-suit.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Royal Zari Gold",
@@ -522,7 +503,6 @@
                 "id": "port-11",
                 "title": "Romantic Organza & Roses Haute Couture",
                 "image": "/images/model-roses.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Studio White",
@@ -538,7 +518,6 @@
                 "id": "port-12",
                 "title": "Champagne Gold Draped Evening Silhouette",
                 "image": "/images/tara-pillar-chromatics.webp",
-                "objectPosition": "50% 20%",
                 "variants": [
                   {
                     "name": "Gala Midnight",
